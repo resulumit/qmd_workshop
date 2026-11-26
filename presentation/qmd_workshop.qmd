@@ -4276,12 +4276,6 @@ format:
 :::
 ::::
 
-<br>
-
-<span class="footnote">This replaces `header-includes` in R Markdown, which continues to work in Quarto as well.</span>
-
-
-
 ## Format-Specific Tuning | Exercises 36 -- 37 {.action-slide #exercises-36-37}
 {{< countdown id="timer-17" minutes=7 seconds=30 top=0 >}}
 
@@ -4424,15 +4418,16 @@ Notice that
 
 ## Version Control | RStudio
 
-- RStudio offers an easy way to work with Git and GitHub, although not the only one
-  - buttons for the most common Git commands, in the `Git` tab
-  - this workshop uses these buttons, as well as R functions
-      - most steps can also be done with functions from `usethis` --- see <a href="https://usethis.r-lib.org" target="_blank">usethis.r-lib.org</a>
-  - rather than typing commands in the `Terminal`, e.g., `git commit`, or using other apps, e.g., GitHub Desktop
+- RStudio offers an easy way to work with Git and GitHub<sup>*</sup>
+  - with buttons for the most common Git commands, available in the `Git` tab
+  - complemented with functions from `usethis` and `gitcreds`
 
 - Version control with Git and GitHub, in RStudio, requires
   1. [initial setup]{.yellow-h}, done once --- a bit technical, but worth the hassle
   2. [project setup]{.yellow-h}, repeated for every project --- shorter, less complicated
+
+<br>
+<span class="footnote">* Alternatively, Git and GitHub can be used by typing commands in the `Terminal`, e.g., `git commit`, or with other apps, e.g., GitHub Desktop.</span>
 
 ## Version Control | Initial Setup | Overview
 
