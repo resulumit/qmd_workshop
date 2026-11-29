@@ -35,12 +35,11 @@ format:
 
 ## Who am I? | Resul Umit
 
-- Associate Professor at <a href="https://www.durham.ac.uk/staff/resul-umit/" target="_blank">Durham University</a>, UK
+- Associate Professor at <a href="https://www.durham.ac.uk/staff/resul-umit/" target="_blank">Durham University</a>, UK   
+  - working on representation, elections, parliaments, and environmental politics
+    - e.g., <a href="https://doi.org/10.1017/S0007123422000618" target="_blank">a publication</a> on the effects of MP rebellion in parliament
 
 - Data Editor at <a href="https://www.tandfonline.com/journals/upcp20" target="_blank">Political Communication</a>, from January 2027
-
-- Interested in representation, elections, and parliaments
-  - e.g., <a href="https://doi.org/10.1017/S0007123422000618" target="_blank">a publication</a> on the effects of MP rebellion in parliament
 
 - Teaching workshops, also on
   - working with social media data, e.g., from Bluesky
@@ -234,7 +233,7 @@ Now, with [R Markdown, and then Quarto]{.yellow-h}, I am ... happy!
 ## The Workshop | Overview
 
 - Two days, on how to write reproducible research papers with Quarto
-  - ~250 slides, 51 exercises, and time for working on your own paper
+  - ~250 slides, 52 exercises, and time for working on your own paper
 
 - Based on re-creating a mock manuscript with Quarto
   - plus, improving its reproducibility and version-controlling it
@@ -881,7 +880,7 @@ For those who already use R Markdown, the key differences<sup>*</sup> are
 
 <br>
 
-<span class="footnote">The old syntax continues to work in most cases, but the new one is recommended.</span>
+<span class="footnote">* The old syntax continues to work in most cases, but the new one is recommended.</span>
 
 ## Quarto Document | Notes
 
@@ -1148,14 +1147,14 @@ Quotation marks are optional for strings without special characters
 
 - Quarto recognises dates, and formats them in a standard way
   - `date: 4 March 2026` becomes [2026-03-04]{.inline-output} by default
-  - `date-format` defines how they should appear instead
+  - `date-format`<sup>*</sup> defines how they should appear instead
       - e.g., `date-format: "D MMMM YYYY"` turns it into [4 March 2026]{.inline-output}
 
 - Quarto offers a few special values for dates
   - `date: today` becomes the date on which the document is rendered
   - `date: last-modified` becomes the date on which the file was last modified
 
-<span class="footnote">See <a href="https://quarto.org/docs/reference/dates.html" target="_blank">quarto.org/docs/reference/dates.html</a> for the date formats.</span>
+<span class="footnote">* See <a href="https://quarto.org/docs/reference/dates.html" target="_blank">quarto.org/docs/reference/dates.html</a> for the date formats.</span>
 
 ## YAML | Strings | Notes
 
@@ -1516,7 +1515,7 @@ format:
 
 <br>
 
-<span class="footnote">The full list is available at <a href="https://quarto.org/docs/reference/formats/pdf.html" target="_blank">quarto.org/docs/reference/formats/pdf.html</a>.</span>
+<span class="footnote">* The full list is available at <a href="https://quarto.org/docs/reference/formats/pdf.html" target="_blank">quarto.org/docs/reference/formats/pdf.html</a>.</span>
 
 ## YAML | Errors
 
@@ -1779,7 +1778,7 @@ preceded by a blank line. This is the second sentence of that paragraph.
     - apply in `journals.qmd`: paragraph 1
 
 8. Line blocks and block quotes
-    - see `reproduce_this.pdf`, marked `Ex. 8` in the margin
+    - see `reproduce_this.pdf`
     - apply in `journals.qmd`: block quote, between paragraphs 1 and 2; hypothesis 1, between paragraphs 14 and 15; hypothesis 2, between paragraphs 16 and 17
 
 ## Syntax | Headers
@@ -1873,14 +1872,14 @@ Square brackets followed by a class in curly brackets introduce further styles<s
 {{< countdown id="timer-4" minutes=3 top=0 >}}
 
 9. Headers
-    - see `reproduce_this.pdf`, marked `Ex. 9` in the margin
-        - 10 headers, Abstract to References --- the Appendix comes later, in [Exercise 36](#exercises-36-37)
+    - see `reproduce_this.pdf`
+        - 10 headers, Abstract to References --- the Appendix comes later, in [Exercise 37](#exercises-37-38)
     - apply in `journals.qmd`
     - keep the Abstract and References unnumbered, as the other headers are numbered automatically since [Exercise 4](#exercises3_6)
     - if your headers turn into plain text in the PDF, see [this slide](#footnote-headers)
 
 10. Emphases
-    - see `reproduce_this.pdf`, marked `Ex. 10` in the margin
+    - see `reproduce_this.pdf`
         - bold and italics
     - apply in `journals.qmd`: paragraph 2
 
@@ -1936,12 +1935,12 @@ You can also link text to an email address
 {{< countdown id="timer-5" minutes=3 top=0 >}}
 
 11. Links --- internal
-    - see `reproduce_this.pdf`, marked `Ex. 11` in the margin
+    - see `reproduce_this.pdf`
         - the link to the Literature Review section
     - apply in `journals.qmd`: paragraph 4
 
 12. Links --- external
-    - see `reproduce_this.pdf`, marked `Ex. 12` in the margin
+    - see `reproduce_this.pdf`
         - email and website links in the note on the title
     - apply in `journals.qmd`: `thanks` in YAML
 
@@ -2014,16 +2013,16 @@ Notice that
 {{< countdown id="timer-6" minutes=3 top=0 >}}
 
 13. Equations
-    - see `reproduce_this.pdf`, marked `Ex. 13` in the margin
+    - see `reproduce_this.pdf`
     - apply in `journals.qmd`: paragraph 22; block equation, between paragraphs 22 and 23
 
 14. Footnotes
-    - see `reproduce_this.pdf`, marked `Ex. 14` in the margin
+    - see `reproduce_this.pdf`
     - apply in `journals.qmd`: paragraph 3
 
 ## Syntax | Lists
 
-Lines starting with an asterisk [*]{.yellow-h}, a plus [+]{.yellow-h}, or a minus [-]{.yellow-h} sign introduce lists
+Lines starting with an asterisk [*]{.yellow-h}, a plus [+]{.yellow-h}, or a minus [-]{.yellow-h} sign introduce lists<sup>*</sup>
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -2073,7 +2072,7 @@ Lists can be nested within each other, with indentation
 :::
 ::::
 
-<span class="footnote">Lists need a blank line before them, unless they follow another list item.</span>
+<span class="footnote">* Lists need a blank line before them, unless they follow another list item.</span>
 
 ## Syntax | Lists | Numbering
 
@@ -2143,28 +2142,21 @@ Note that
 
 - the syntax for subscripts and superscripts (Markdown) is different than the one for equations (LaTeX)
     - e.g., `R^2^` versus `$R^{2}$`
-    
-## Syntax | Divs and Callouts
 
-Three or more colons `<span class="yellow-h">:::</span>`{=html} introduce divs, which group content and give it a style
+## Syntax | Exercises 15 -- 17 {.action-slide}
+{{< countdown id="timer-7" minutes=3 top=0 >}}
 
-```{.markdown}
-::: {.callout-note}
-This dataset is fabricated, for demonstration purposes only.
-:::
-```
+15. Lists
+    - see `reproduce_this.pdf`
+    - apply in `journals.qmd`: list, between paragraphs 10 and 11
 
-::: {.callout-note}
-This dataset is fabricated, for demonstration purposes only.
-:::
+16. Dashes
+    - see `reproduce_this.pdf`
+    - apply in `journals.qmd`: paragraph 6
 
-<br>
-
-- Divs are also used for, e.g., multi-column layouts, the list of references, and content for specific formats
-    - the latter two covered in Parts [5](#reference-list-placement) and [7](#content-by-format)
-    
-- Callouts come in five types
-    - `note`, `tip`, `important`, `warning`, and `caution`
+17. Subscripts and superscripts
+    - see `reproduce_this.pdf`
+    - apply in `journals.qmd`: paragraph 5
 
 ## Syntax | Page Breaks {#page-breaks}
 
@@ -2190,20 +2182,35 @@ Note that
 
 <span class="footnote">* Shortcodes are special Quarto commands, written between <code>&#123;&#123;&lt;</code> and <code>&gt;&#125;&#125;</code>. Others include, e.g., <code>&#123;&#123;&lt; lipsum &gt;&#125;&#125;</code> for placeholder text.</span>
 
-## Syntax | Exercises 15 -- 17 {.action-slide}
-{{< countdown id="timer-7" minutes=3 top=0 >}}
+## Syntax | Divs and Callouts
 
-15. Lists
-    - see `reproduce_this.pdf`, marked `Ex. 15` in the margin
-    - apply in `journals.qmd`: list, between paragraphs 10 and 11
+Three or more colons `<span class="yellow-h">:::</span>`{=html} introduce divs, which group content and give it a style
 
-16. Dashes
-    - see `reproduce_this.pdf`, marked `Ex. 16` in the margin
-    - apply in `journals.qmd`: paragraph 6
+```{.markdown}
+::: {.callout-note}
+This dataset is fabricated, for demonstration purposes only.
+:::
+```
 
-17. Subscripts and superscripts
-    - see `reproduce_this.pdf`, marked `Ex. 17` in the margin
-    - apply in `journals.qmd`: paragraph 5
+::: {.callout-note}
+This dataset is fabricated, for demonstration purposes only.
+:::
+
+<br>
+
+- Divs are also used for, e.g., multi-column layouts, the list of references, and content for specific formats
+    - the latter two covered in Parts [5](#reference-list-placement) and [7](#content-by-format)
+    
+- Callouts come in five types
+    - `note`, `tip`, `important`, `warning`, and `caution`
+
+
+## Syntax | Exercise 18 {.action-slide}
+{{< countdown id="timer-27" minutes=2 top=0 >}}
+
+18. Page breaks
+    - see `reproduce_this.pdf` --- the Introduction starts on a new page
+    - apply in `journals.qmd`: before header 2, the Introduction
 
 # Part 5. Managing References {#part5 .part-slide background-color="#447099"}
 
@@ -2426,8 +2433,8 @@ For links from in-text citations to the reference list, set `link-citations: tru
 
 - a click on these links takes the reader to the relevant entry in the list
 
-- the `citecolor` variable makes these links visible, in PDF outputs
-  - setting this is not necessary for the links to work
+- in PDF outputs, the `citecolor` variable sets the colour of these links
+  - blue by default
 
 :::
 
@@ -2438,7 +2445,7 @@ For links from in-text citations to the reference list, set `link-citations: tru
 bibliography: references.bib
 csl: apa_7th.csl
 link-citations: true
-citecolor: blue
+citecolor: red
 format: pdf
 ---
 ```
@@ -2496,22 +2503,22 @@ format: pdf
 :::
 ::::
 
-## References | Exercises 18 -- 21 {.action-slide}
+## References | Exercises 19 -- 22 {.action-slide}
 {{< countdown id="timer-8" minutes=7 seconds=30 top=0 >}}
 
-18. Add an entry to `references.bib` for the following article
+19. Add an entry to `references.bib` for the following article
     - @hirsch2005, "An index to quantify an individual's scientific research output", with DOI `10.1073/pnas.0507655102`
 
-19. Reproduce the citations and the reference list in the mock paper
-    - see `reproduce_this.pdf`, marked `Ex. 19` in the margin
+20. Reproduce the citations and the reference list in the mock paper
+    - first, add `references.bib` and `apa_7th.csl` to the YAML
+    - see `reproduce_this.pdf`
     - apply in `journals.qmd`: paragraphs 7 to 9
 
-20. Change the reference style
-    - download the `.csl` file for your favourite style from <a href="https://www.zotero.org/styles" target="_blank">zotero.org/styles</a>
-    - put it into the `manuscript` folder
+21. Change the reference style
+    - download the `.csl` file for your favourite style from <a href="https://www.zotero.org/styles" target="_blank">zotero.org/styles</a>, into the `manuscript` folder
     - update the YAML variable, and render
 
-21. Link the citations to the reference list
+22. Link the citations to the reference list
 
 ## Your Paper | Converting Existing Documents {#converting-documents}
 
@@ -2720,7 +2727,7 @@ Code chunks can take further options
 
 ## Code Chunks | Options | R Markdown Syntax
 
-The R Markdown syntax for options continues to work
+The R Markdown syntax for options continues to work<sup>*</sup>
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -2800,7 +2807,7 @@ Quarto
 
 <br>
 
-<span class="footnote">Notice that dots in option names become hyphens, e.g., `fig.cap` becomes `fig-cap`.</span>
+<span class="footnote">* Notice that dots in option names become hyphens, e.g., `fig.cap` becomes `fig-cap`.</span>
 
 ## Code Chunks | Options | Defaults
 
@@ -3062,7 +3069,7 @@ You do not need to render the whole document to test your code
 
 ## Inline Code | Overview
 
-Code can also be incorporated in text, with the <code>&#96;{r} &#96;</code> syntax
+Code can also be incorporated in text, with the <code>&#96;{r} &#96;</code> syntax<sup>*</sup>
 
 - unlike chunks, these do not take options
 - the output document displays the result of the code
@@ -3071,7 +3078,7 @@ Code can also be incorporated in text, with the <code>&#96;{r} &#96;</code> synt
 
 <br>
 
-<span class="footnote">The R Markdown syntax for inline code, <code>&#96;r &#96;</code>, continues to work as well.</span>
+<span class="footnote">* The R Markdown syntax for inline code, <code>&#96;r &#96;</code>, continues to work as well.</span>
 
 ## Inline Code | Examples
 
@@ -3105,20 +3112,20 @@ language other than English.
 __Only `{r} nrow(subset(df, english == 0))` journals__ in the dataset are published in a language other than English.
 :::
 
-## Code | Exercises 22 -- 24 {.action-slide}
+## Code | Exercises 23 -- 25 {.action-slide}
 {{< countdown id="timer-9" minutes=7 seconds=30 top=0 >}}
 
-22. Setup chunk
+23. Setup chunk
     - introduce a setup chunk that loads `dplyr`, `ggplot2`, and `modelsummary`, and imports raw data
     - set one or more document-level defaults for chunk options, with `execute` in YAML
 
-23. Data chunk
+24. Data chunk
     - introduce a data chunk to transform `subfield` and `english` into factors
     - create a new variable `age`, based on `since`
     - drop `since` from the data frame
 
-24. Inline code
-    - see `reproduce_this.pdf`, marked `Ex. 24` in the margin --- i.e., 1091 observations, and 4.68 issues per year
+25. Inline code
+    - see `reproduce_this.pdf` --- i.e., 1091 observations, and 4.68 issues per year
     - apply in `journals.qmd`: paragraphs 21 and 23 --- hint: use the `nrow()` and `mean()` functions
 
 # Figures {.part-slide background-color="#447099"}
@@ -3164,22 +3171,40 @@ The syntax `![Figure caption](file.extension)` embeds images produced elsewhere<
 
 ## Figures | Images | Attributes
 
-Attributes, such as `fig-align`, go in curly brackets after the image
+Attributes, such as `width` and `fig-align`, go in curly brackets after the image
 
 ````{.markdown}
-![A screenshot of the Google Scholar homepage](../image/google_scholar.png){fig-align="right"}
+![](../image/google_scholar.png){width="20%" fig-align="right"}
 ````
 
-::: {.output-box .page style="text-align:center;"}
-![Figure 1: A screenshot of the Google Scholar homepage](../image/google_scholar.png){width="30%" fig-align="right"}
+::: {.output-box .page}
+![](../image/google_scholar.png){width="20%" fig-align="right"}
 :::
 
+<br>
+
+Note that `fig-align` works only for figures narrower than the page, e.g., with `width="20%"`
+
+- and, in PDF outputs, only for figures without a caption --- in Markdown and in code chunks alike
+
 ## Figures | Images | `knitr`
+
+:::: {.columns}
+::: {.column width="50%"}
 
 The `knitr` package offers an alternative, with the `include_graphics()` function
 
 - this goes inside code chunks, like figures created with code
-  - and therefore takes the same chunk options, e.g., `fig-cap` and `fig-align`
+  - and therefore takes the same chunk options, e.g., `fig-cap`
+
+Notice that
+
+- the function is used as `package::function()`, without loading the package
+- size is defined with `out-width` or `out-height`, rather than `fig-width` and `fig-height`
+
+:::
+
+::: {.column width="50%"}
 
 ````{.markdown}
 ```{{r}}
@@ -3191,20 +3216,14 @@ knitr::include_graphics("../image/google_scholar.png")
 ```
 ````
 
-<br>
+:::
+::::
 
-Notice that
-
-- the function is used with the double-colon operator [::]{.yellow-h}
-  - i.e., `package::function()`, without loading the package
-- size is defined with `out-width` or `out-height`
-  - rather than `fig-width` and `fig-height`, which are for figures created with code
-
-## Figures | Exercise 25 {.action-slide}
+## Figures | Exercise 26 {.action-slide}
 {{< countdown id="timer-10" minutes=3 top=0 >}}
 
-25. Images
-    - see `reproduce_this.pdf`: figure 1, marked `Ex. 25` in the margin
+26. Images
+    - see `reproduce_this.pdf`: figure 1
     - apply in `journals.qmd`: figure 1, between paragraphs 19 and 20
 
 ## Figures | `ggplot2` | Overview
@@ -3418,15 +3437,15 @@ ggplot(data = df, mapping = aes(x = h5_median, y = h5_index, color = subfield)) 
   - LaTeX moves them to where they fit best, e.g., the top of the next page
   - `#| fig-pos: "H"` keeps them where they are in the text
 
-## Figures | Exercises 26 -- 27 {.action-slide}
+## Figures | Exercises 27 -- 28 {.action-slide}
 {{< countdown id="timer-11" minutes=10 top=0 >}}
 
-26. Bar plot
-    - see `reproduce_this.pdf`: figure 2, marked `Ex. 26` in the margin
+27. Bar plot
+    - see `reproduce_this.pdf`: figure 2
     - apply in `journals.qmd`: figure 2, between paragraphs 21 and 22
 
-27. Scatter plot
-    - see `reproduce_this.pdf`: figure 3, marked `Ex. 27` in the margin
+28. Scatter plot
+    - see `reproduce_this.pdf`: figure 3
     - apply in `journals.qmd`: figure 3, between paragraphs 27 and 28
 
 # Tables {.part-slide background-color="#447099"}
@@ -3532,11 +3551,11 @@ Note that
 - hand-made tables are not reproducible
   - suitable for text, not for numbers that come from data
 
-## Tables | Exercise 28 {.action-slide}
+## Tables | Exercise 29 {.action-slide}
 {{< countdown id="timer-12" minutes=5 top=0 >}}
 
-28. Markdown tables
-    - see `reproduce_this.pdf`: table 1, marked `Ex. 28` in the margin
+29. Markdown tables
+    - see `reproduce_this.pdf`: table 1
     - apply in `journals.qmd`: table 1, between paragraphs 11 and 12
 
 ## Tables | Code
@@ -3561,7 +3580,6 @@ Table the first four rows of the dataset, with `datasummary_df()`
 ::: {.column width="45%"}
 ````{.markdown}
 ```{{r}}
-#|
 #| tbl-cap: "First four rows of the dataset"
 
 datasummary_df(head(df, n = 4))
@@ -3679,7 +3697,7 @@ datasummary(h5_index + h5_median + issues + age ~
 
 ## Tables | Summary Statistics | Labels
 
-Rename the variables, in the formula, with backticks [`]{.yellow-h} around names with spaces
+Rename the variables, in the formula<sup>*</sup>, with backticks [`]{.yellow-h} around names with spaces
 
 :::: {.columns}
 ::: {.column width="45%"}
@@ -3718,13 +3736,13 @@ datasummary((`H5 Index` = h5_index) + (`H5 Median` = h5_median) +
 
 <br>
 
-<span class="footnote">When using `datasummary_skim()`, rename the variables while selecting them, e.g., ``select(df, `H5 Index` = h5_index)``.</span>
+<span class="footnote">* When using `datasummary_skim()`, rename the variables while selecting them, e.g., ``select(df, `H5 Index` = h5_index)``.</span>
 
-## Tables | Exercise 29 {.action-slide #exercise-29}
+## Tables | Exercise 30 {.action-slide #exercise-30}
 {{< countdown id="timer-13" minutes=7 seconds=30 top=0 >}}
 
-29. Summary statistics tables
-    - see `reproduce_this.pdf`: table 2, and the table in the appendix, marked `Ex. 29` in the margin
+30. Summary statistics tables
+    - see `reproduce_this.pdf`: table 2, and the table in the appendix
     - apply in `journals.qmd`: table 2, between paragraphs 23 and 24
     - add the table in the appendix with `datasummary_skim(df)`, for now at the end of the document
 
@@ -3919,11 +3937,11 @@ modelsummary(list("Model 1" = m1, "Model 2" = m2),
 - Most model types are supported
   - e.g., `glm()`, `fixest::feols()`, `lme4::lmer()`
 
-## Tables | Exercise 30 {.action-slide}
+## Tables | Exercise 31 {.action-slide}
 {{< countdown id="timer-14" minutes=7 seconds=30 top=0 >}}
 
-30. Regression tables
-    - see `reproduce_this.pdf`: table 3, marked `Ex. 30` in the margin
+31. Regression tables
+    - see `reproduce_this.pdf`: table 3
     - apply in `journals.qmd`: table 3, between paragraphs 30 and 31
 
 # Part 7. Fine-Tuning {#part7 .part-slide background-color="#447099"}
@@ -4065,21 +4083,26 @@ modelsummary(list("Model 1" = lm1, "Model 2" = lm2),
 [Table 1](#) provides results from two OLS models.
 :::
 
-## Cross-References | Exercises 31 -- 32 {.action-slide}
-{{< countdown id="timer-15" minutes=5 top=0 >}}
+## Cross-References | Exercises 32 -- 34 {.action-slide}
+{{< countdown id="timer-15" minutes=7 seconds=30 top=0 >}}
 
-31. Referring to figures
+32. Referring to figures
     - give labels and captions to the three figures in `journals.qmd`
-    - see `reproduce_this.pdf`, marked `Ex. 31` in the margin
+    - see `reproduce_this.pdf`
     - apply in `journals.qmd`: paragraphs 19, 21, and 27
 
-32. Referring to Markdown tables
-    - see `reproduce_this.pdf`, marked `Ex. 32` in the margin
+33. Referring to Markdown tables
+    - see `reproduce_this.pdf`
     - apply in `journals.qmd`: paragraph 11
+
+34. Referring to tables
+    - give labels and captions to the tables produced by code in `journals.qmd`
+    - see `reproduce_this.pdf`
+    - apply in `journals.qmd`: paragraphs 23 and 29
 
 ## Cross-References | Equations
 
-For equations, add the label in curly brackets, after the closing dollar signs
+For equations<sup>*</sup>, add the label in curly brackets, after the closing dollar signs
 
 ```{.markdown}
 $$
@@ -4099,7 +4122,7 @@ According to [Equation 1](#), space and time are linked.
 
 <br>
 
-<span class="footnote">Only block equations, with double dollar signs, can be cross-referenced.</span>
+<span class="footnote">* Only block equations, with double dollar signs, can be cross-referenced.</span>
 
 ## Cross-References | Sections
 
@@ -4145,20 +4168,16 @@ Note that
 - standard errors can be extracted from `summary(lm1)$coefficients`
   - e.g., `summary(lm1)$coefficients["issues", "Std. Error"]`
 
-## Cross-References | Exercises 33 -- 35 {.action-slide}
-{{< countdown id="timer-16" minutes=7 seconds=30 top=0 >}}
+## Cross-References | Exercises 35 -- 36 {.action-slide}
+{{< countdown id="timer-16" minutes=5 top=0 >}}
 
-33. Referring to tables
-    - give labels and captions to the tables produced by code in `journals.qmd`
-    - see `reproduce_this.pdf`, marked `Ex. 33` in the margin
-    - apply in `journals.qmd`: paragraphs 23 and 29
-
-34. Referring to results in regression tables
-    - see `reproduce_this.pdf`, marked `Ex. 34` in the margin
+35. Referring to results in regression tables
+    - see `reproduce_this.pdf`
     - apply in `journals.qmd`: paragraph 29
+    - hint: inline code can only use objects created earlier in the document --- move the models into a chunk before paragraph 29, e.g., after the data chunk
 
-35. Referring to equations and sections
-    - see `reproduce_this.pdf`, marked `Ex. 35` in the margin
+36. Referring to equations and sections
+    - see `reproduce_this.pdf`
     - apply in `journals.qmd`: paragraph 22
     - add one reference to a section of your choice
 
@@ -4276,18 +4295,18 @@ format:
 :::
 ::::
 
-## Format-Specific Tuning | Exercises 36 -- 37 {.action-slide #exercises-36-37}
+## Format-Specific Tuning | Exercises 37 -- 38 {.action-slide #exercises-37-38}
 {{< countdown id="timer-17" minutes=7 seconds=30 top=0 >}}
 
-36. Appendix
-    - see `reproduce_this.pdf`, marked `Ex. 36` in the margin
+37. Appendix
+    - see `reproduce_this.pdf`
     - add an appendix after the list of references, on a new page
         - hint: see page breaks ([Part 4](#page-breaks)) and the reference list ([Part 5](#reference-list-placement))
-    - move the summary of all variables, from [Exercise 29](#exercise-29), into the appendix
+    - move the summary of all variables, from [Exercise 30](#exercise-30), into the appendix
         - if the table appears above the header, add `#| tbl-pos: "H"` to its chunk
 
-37. Appendix numbering
-    - see `reproduce_this.pdf`, marked `Ex. 37` in the margin
+38. Appendix numbering
+    - see `reproduce_this.pdf`
     - number the pages and tables of the appendix as A1, A2, ..., with raw LaTeX
     - observe that the cross-reference in paragraph 23 changes from Table 4 to Table A1
 
@@ -4499,7 +4518,7 @@ usethis::git_default_branch_configure()
 
 :::: {.columns}
 ::: {.column width="55%"}
-5. Create a personal access token (PAT), in the `Console`
+5. Create a personal access token (PAT)<sup>*</sup>, in the `Console`
     - GitHub requires a token, rather than your password, when RStudio talks to it
     - in the browser, keep the pre-selected settings, set an expiration date, and click `Generate token`
     - copy the token --- you will not be able to see it again
@@ -4528,7 +4547,7 @@ gitcreds::gitcreds_set()
 :::
 ::::
 
-<span class="footnote">For details, and for troubleshooting, see <a href="https://happygitwithr.com/https-pat" target="_blank">happygitwithr.com/https-pat</a> [@happygit].</span>
+<span class="footnote">* For details, and for troubleshooting, see <a href="https://happygitwithr.com/https-pat" target="_blank">happygitwithr.com/https-pat</a> [@happygit].</span>
 
 ## Version Control | Initial Setup | Check {.action-slide}
 
@@ -4845,16 +4864,16 @@ To ignore a file that is already tracked, adding it to `.gitignore` is not enoug
 
 <span class="footnote">* This is the only Git command in this workshop that requires the `Terminal`.</span>
 
-## Version Control | Exercises 38 -- 39 {.action-slide}
+## Version Control | Exercises 39 -- 40 {.action-slide}
 {{< countdown id="timer-18" minutes=5 top=0 >}}
 
-38. Reproducibility and version control
+39. Reproducibility and version control
     - imagine that, after producing all the tables and figures, and writing up your results, you have decided to exclude journals from Oceania from the analysis
         - hint: use the `filter()` function in the data chunk
     - render, and observe how the tables, figures, and inline numbers change
     - commit and push to GitHub
 
-39. Ignoring files
+40. Ignoring files
     - stop tracking the rendered outputs of `journals.qmd`
         - e.g., `journals.pdf`, `journals.docx`
     - commit and push to GitHub
@@ -4934,7 +4953,7 @@ branch_map <- function(merged = FALSE) {
 
 - It requires human intervention
   - to decide which edit to keep, and which one to discard
-  - Git marks the conflicting lines in the file, for you to edit --- see [Exercises 46 -- 47](#exercises-45-46)
+  - Git marks the conflicting lines in the file, for you to edit --- see [Exercises 47 -- 48](#exercises-46-47)
 
 ## Collaboration | Project Setup {#collaboration-setup}
 
@@ -4969,19 +4988,19 @@ usethis::use_github(private = TRUE)
     - at `Settings -> Collaborators -> Add people`
     - with their GitHub username, full name, or email address
 
-## Collaboration | Exercises 40 -- 42 {.action-slide}
+## Collaboration | Exercises 41 -- 43 {.action-slide}
 {{< countdown id="timer-19" minutes=10 top=0 >}}
 
-40. Roles
+41. Roles
     - in groups of two or three, decide who is the owner --- the others are collaborators
     - the owner's workshop project, already on GitHub, becomes the group's project
         - no new project is needed; collaborators keep their own projects aside
 
-41. Invitation to collaborate
+42. Invitation to collaborate
     - *owner*: invite the collaborator(s) to the repository
         - hint: you will need their GitHub username, full name, or email address
 
-42. Collaborator setup
+43. Collaborator setup
     - *collaborator(s)*: accept the invitation, and copy the repository as a new RStudio project
         - hint: `File -> New Project -> Version Control -> Git`, with the repository address ending in `.git`
     - observe the new project and its files --- not to be confused with your own
@@ -4999,10 +5018,10 @@ Pull before you start, push when you finish
 - Pull and push frequently
   - the smaller the gaps between versions, the lower the risk of merge conflicts
 
-## Collaboration | Exercise 43 {.action-slide}
+## Collaboration | Exercise 44 {.action-slide}
 {{< countdown id="timer-20" minutes=5 top=0 >}}
 
-43. Non-simultaneous collaboration
+44. Non-simultaneous collaboration
     - take turns to edit the authors in the YAML of `journals.qmd`, one person at a time
         - *owner*: replace Jane Doe with your own name, save, commit, and push
         - *everyone*: observe the commit [on GitHub]{.yellow-h}, by clicking on the commit message
@@ -5020,10 +5039,10 @@ Notice that you should not have encountered any errors or merge conflicts
 - the same applies to a single author working on multiple computers
   - e.g., a desktop at the office, and a laptop at home
 
-## Collaboration | Exercise 44 {.action-slide}
+## Collaboration | Exercise 45 {.action-slide}
 {{< countdown id="timer-21" minutes=10 top=0 >}}
 
-44. Simultaneous collaboration --- different lines
+45. Simultaneous collaboration --- different lines
     - work on `journals.qmd`, all at the same time
         - *owner*: edit the first header, save, commit, and push
         - *collaborator(s)*: edit the second header --- or the third, if you are the second collaborator --- save, commit, and push
@@ -5045,14 +5064,14 @@ hint: have locally. ...
 - the solution is to pull, and then to push again
   - the versions are merged automatically, on your [local]{.yellow-h} repository, as the edits are on different lines
 
-## Collaboration | Exercises 45 -- 46 {.action-slide #exercises-45-46}
+## Collaboration | Exercises 46 -- 47 {.action-slide #exercises-46-47}
 {{< countdown id="timer-22" minutes=10 top=0 >}}
 
-45. Rejected push
+46. Rejected push
     - *collaborator(s)*: pull, and then push again, one after the other
     - *everyone*: pull, and observe that all the edited headers are in the document
 
-46. Simultaneous collaboration --- same line
+47. Simultaneous collaboration --- same line
     - work on `journals.qmd`, at the same time
         - *owner and one collaborator*: edit the first header, differently, save, commit, and push
         - *the other collaborator, if any*: follow on the screen of the first collaborator
@@ -5083,10 +5102,10 @@ Notice that you have encountered not only an error, but also a merge conflict
 :::
 ::::
 
-## Collaboration | Exercise 47 {.action-slide}
+## Collaboration | Exercise 48 {.action-slide}
 {{< countdown id="timer-23" minutes=5 top=0 >}}
 
-47. Merge conflict
+48. Merge conflict
     - *the collaborator with the conflict*: solve it, save, commit, and push
     - *everyone*: pull, and observe the header that the group has ended up with
     
@@ -5163,16 +5182,16 @@ The workflow with branches involves four steps, two of which are new
   - after the owner has merged the pull request
 
 
-## Collaboration | Exercises 48 -- 49 {.action-slide}
+## Collaboration | Exercises 49 -- 50 {.action-slide}
 {{< countdown id="timer-24" minutes=10 top=0 >}}
 
-48. Pull request
+49. Pull request
     - *collaborator(s)*: create a branch, named after yourself
     - edit a sentence in `journals.qmd`, save, commit, and push
         - with two collaborators, each in a different paragraph
     - create a pull request, on GitHub
 
-49. Merging
+50. Merging
     - *owner*: review the pull request(s), on GitHub, comment, and merge into `main`
     - *everyone*: return to `main`, pull, and observe the edits
 
@@ -5187,10 +5206,10 @@ The workflow with branches involves four steps, two of which are new
   - made directly to `main`, or proposed as a pull request
   - pull them before you continue working
 
-## Collaboration | Exercise 50 {.action-slide}
+## Collaboration | Exercise 51 {.action-slide}
 {{< countdown id="timer-25" minutes=5 top=0 >}}
 
-50. Editing on GitHub
+51. Editing on GitHub
     - *everyone*: make an edit to `journals.qmd`, on GitHub
         - the owner commits directly to `main`; collaborators create a pull request
     - *owner*: merge the pull request(s)
@@ -5330,7 +5349,7 @@ quarto::quarto_use_template("quarto-journals/jss", dir = "new_manuscript")
 
 :::: {.columns}
 ::: {.column width="50%"}
-Quarto has a standard way of listing authors
+Quarto has a standard way of listing authors<sup>*</sup>
 
 - each author starts with a dash and `name`
   - followed by other details, e.g., `email`, `orcid`, `corresponding`
@@ -5367,12 +5386,12 @@ format: jss-pdf
 
 <br> 
 
-<span class="footnote">See <a href="https://quarto.org/docs/journals/authors.html" target="_blank">quarto.org/docs/journals/authors.html</a> for all the options, e.g., `url`, `note`, `equal-contributor`.</span>
+<span class="footnote">* See <a href="https://quarto.org/docs/journals/authors.html" target="_blank">quarto.org/docs/journals/authors.html</a> for all the options, e.g., `url`, `note`, `equal-contributor`.</span>
 
-## Extensions | Exercise 51 {.action-slide}
+## Extensions | Exercise 52 {.action-slide}
 {{< countdown id="timer-26" minutes=10 top=0 >}}
 
-51. Journal formats
+52. Journal formats
     - make a copy of `journals.qmd`, named `journals_jss.qmd`, in the same folder
     - add the JSS format, or another format of your choice, to the `manuscript` folder
         - as on [this slide](#journal-formats)
@@ -5385,7 +5404,7 @@ format: jss-pdf
 
 :::: {.columns}
 ::: {.column width="55%"}
-A `_quarto.yml` file, in the main folder, turns the folder into a Quarto project
+A `_quarto.yml` file, in the main folder, turns the folder into a Quarto project<sup>*</sup>
 
 - useful for projects with more than one Quarto document
   - e.g., a manuscript, an online appendix, and a presentation
@@ -5407,13 +5426,13 @@ csl: apa.csl
 
 <br>
 
-<span class="footnote">See <a href="https://quarto.org/docs/projects/quarto-projects.html" target="_blank">quarto.org/docs/projects/quarto-projects.html</a>.</span>
+<span class="footnote">* See <a href="https://quarto.org/docs/projects/quarto-projects.html" target="_blank">quarto.org/docs/projects/quarto-projects.html</a>.</span>
 
 ## Going Further | Quarto Projects | Types
 
 :::: {.columns}
 ::: {.column width="55%"}
-The `type` of a project determines what Quarto builds from its documents
+The `type` of a project<sup>*</sup> determines what Quarto builds from its documents
 
 - `default`: each document on its own, as so far
 - `book`: chapters combined into one document
@@ -5441,7 +5460,7 @@ book:
 
 <br>
 
-<span class="footnote">See <a href="https://quarto.org/docs/books/" target="_blank">quarto.org/docs/books</a> and <a href="https://quarto.org/docs/websites/" target="_blank">quarto.org/docs/websites</a>.</span>
+<span class="footnote">* See <a href="https://quarto.org/docs/books/" target="_blank">quarto.org/docs/books</a> and <a href="https://quarto.org/docs/websites/" target="_blank">quarto.org/docs/websites</a>.</span>
 
 ## Going Further | Sharing
 

@@ -31,6 +31,8 @@ Journals that publish more issues, and those that publish in English, have highe
 >
 > --- George E. P. Box
 
+{{< pagebreak >}}
+
 <!-- header 2 -->
 
 # Introduction

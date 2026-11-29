@@ -8,7 +8,7 @@ You are welcome to use these materials for your own teaching --- simply credit t
 
 ## Contents
 
-The workshop is divided into ten parts. Most parts include exercises &mdash; 51 in total.
+The workshop is divided into ten parts. Most parts include exercises &mdash; 52 in total.
 
 |[]() |      |
 |------|------|
