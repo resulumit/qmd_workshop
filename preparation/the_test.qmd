@@ -1,6 +1,6 @@
 ---
 title: "The Test"
-subtitle: "Reproducible Research with Quarto and GitHub"
+subtitle: "Writing Reproducible Research Papers with Quarto"
 execute:
   echo: false
   message: false
