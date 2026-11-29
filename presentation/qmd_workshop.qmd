@@ -1,6 +1,6 @@
 ---
-title: "Reproducible Research with Quarto and GitHub"
-subtitle: "Writing Research Papers with Quarto, Git, and GitHub"
+title: "Writing Reproducible Research Papers with Quarto"
+subtitle: "and Collaborating on Them with Git and GitHub"
 author: "Resul Umit"
 date: 2026-11-21
 date-format: "MMMM YYYY"
@@ -243,8 +243,7 @@ Now, with [R Markdown, and then Quarto]{.yellow-h}, I am ... happy!
   - does not cover programming with R, e.g., writing functions
   - the ability to regress, plot, and table in R will be very helpful, but not necessary
 
-- These slides are from my Quarto workshop, run at <a href="https://www.unilu.ch/en/study/study-programmes/masters-degrees/faculty-of-humanities-and-social-sciences/lucerne-master-in-computational-social-sciences-lumacss/" target="_blank">LUMACSS</a> as a course
-  - they remain online, at <a href="https://resulumit.com/teaching/qmd_workshop.html" target="_blank">resulumit.com/teaching/qmd_workshop.html</a>
+- These slides remain online, at <a href="https://resulumit.com/teaching/qmd_workshop.html" target="_blank">resulumit.com/teaching/qmd_workshop.html</a>
 
 ## The Workshop | Contents {#contents-slide}
 
@@ -255,7 +254,7 @@ Now, with [R Markdown, and then Quarto]{.yellow-h}, I am ... happy!
 ::: {.column width="50%"}
 
 [Part 1. Getting the Tools Ready](#part1)  
-&nbsp;&nbsp;&nbsp;&nbsp;e.g., downloading course material
+&nbsp;&nbsp;&nbsp;&nbsp;e.g., downloading the materials
 
 
 [Part 2. Introducing Quarto](#part2)  

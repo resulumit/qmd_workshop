@@ -1,5 +1,5 @@
 ---
-title: "Reproducible Research with Quarto and GitHub"
+title: "Writing Reproducible Research Papers with Quarto"
 subtitle: "Preparation Guide"
 author: "Resul Umit"
 date: today
@@ -26,15 +26,15 @@ format:
 
 # Purpose
 
-The purpose of this guide is to help you prepare for the Reproducible Research with Quarto and GitHub course by:
+The purpose of this guide is to help you prepare for the workshop by:
 
 1. [setting up the required software](#software) on your computer,
-2. [choosing a project of your own](#project) to work on during the course, and
-3. optionally, [printing two documents](#printing) to use during the course.
+2. [choosing a project of your own](#project) to work on during the workshop, and
+3. optionally, [printing two documents](#printing) to use during the workshop.
 
-Following these preparation steps will allow you to fully participate in all course activities without technical interruptions. The time you invest in preparation will make the sessions more productive and easier to follow.
+Following these preparation steps will allow you to fully participate in all workshop activities without technical interruptions. The time you invest in preparation will make the sessions more productive and easier to follow.
 
-If you encounter any issues during the pre-course setup, or if you have any related questions, please don't hesitate to get in touch with me via email at [resul.umit@durham.ac.uk](mailto:resul.umit@durham.ac.uk).
+If you encounter any issues during the pre-workshop setup, or if you have any related questions, please don't hesitate to get in touch with me via email at [resul.umit@durham.ac.uk](mailto:resul.umit@durham.ac.uk).
 
 # 1. Setting up the required software {#software}
 
@@ -42,7 +42,7 @@ You might already have some of the software that we need --- R, RStudio, Quarto,
 
 ## 1.1 Install R and RStudio
 
-R is a powerful, open-source programming language. RStudio is a free integrated development environment (IDE) for R, which we will use throughout the course to work with R, Quarto, Git, and GitHub.
+R is a powerful, open-source programming language. RStudio is a free integrated development environment (IDE) for R, which we will use throughout the workshop to work with R, Quarto, Git, and GitHub.
 
 -   For installation on a **Windows** machine, you can [download R here](https://cran.r-project.org/bin/windows/base/), and [RStudio here](https://docs.posit.co/ide/user/download.html).
 -   For installation on a **Mac** machine, you can [download R here](https://cran.r-project.org/bin/macosx/), and [RStudio here](https://docs.posit.co/ide/user/download.html). Note that you should download the correct version of R for your Mac, depending on whether it has an Apple (M) or an Intel processor.
@@ -51,7 +51,7 @@ If you already have RStudio, you can check whether it needs updating: in RStudio
 
 ## 1.2 Check Quarto
 
-Quarto is the publishing system at the centre of this course. It comes bundled with RStudio, so there is nothing to install separately if your RStudio is up to date. Note that updating R does not update Quarto --- updating RStudio does.
+Quarto is the publishing system at the centre of this workshop. It comes bundled with RStudio, so there is nothing to install separately if your RStudio is up to date. Note that updating R does not update Quarto --- updating RStudio does.
 
 To check your Quarto version, start RStudio, open the `Terminal` tab next to the `Console`[^terminal], type the following, and press `Enter`:
 
@@ -84,7 +84,7 @@ Then, sign up for a free account at [github.com](https://github.com). Note that 
 
 ## 1.5 Install R packages
 
-In this course, we will be using functions from the following packages: `quarto`, `dplyr`, `ggplot2`, `modelsummary`, `usethis`, and `gitcreds`.
+In this workshop, we will be using functions from the following packages: `quarto`, `dplyr`, `ggplot2`, `modelsummary`, `usethis`, and `gitcreds`.
 
 Please install these now --- copy and paste the following code into the `Console` and press `Enter` on your keyboard to run it.
 
@@ -112,7 +112,7 @@ If the rendering fails, please read the error message. If it names a package tha
 
 # 2. Choosing a project of your own {#project}
 
-In between the two days of the course, you will start converting one of your own projects into Quarto, and continue working on it throughout the course, with my help. Please choose one such project in advance, preferably
+In between the two days of the workshop, you will start converting one of your own projects into Quarto, and continue working on it throughout the workshop, with my help. Please choose one such project in advance, preferably
 
 - one that you can convert freely, e.g., single-authored, or with co-authors who are happy for you to try Quarto,
 - one with tables or figures based on data, and
@@ -130,9 +130,9 @@ Please have the files that belong to this project ready on your computer, such a
 
 This step is entirely optional --- if you prefer not to print anything, that is perfectly fine.
 
-During the course, you will work in RStudio while following the slides and reading a PDF document. If you are working on a single, small screen, such as a laptop, having some of these on paper can save screen space. If you wish, print the following and keep them at hand:
+During the workshop, you will work in RStudio while following the slides and reading a PDF document. If you are working on a single, small screen, such as a laptop, having some of these on paper can save screen space. If you wish, print the following and keep them at hand:
 
-- `reproduce_this.pdf`, attached to the email with which you received this guide: the document that we will re-create during the course (11 pages)
+- `reproduce_this.pdf`, attached to the email with which you received this guide: the document that we will re-create during the workshop (11 pages)
 - the [Quarto cheat sheet](https://rstudio.github.io/cheatsheets/quarto.pdf), which summarises much of what we will cover (2 pages)
 
-Both documents will also be available electronically during the course.
+Both documents will also be available electronically during the workshop.

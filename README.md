@@ -1,4 +1,4 @@
-# Reproducible Research with Quarto and GitHub
+# Writing Reproducible Research Papers with Quarto
 
 This repository holds the materials for a workshop on writing reproducible research papers with Quarto, and on version-controlling and collaborating on them with Git and GitHub, first taught at the [Lucerne Master in Computational Social Sciences (LUMACSS)](https://www.unilu.ch/en/study/study-programmes/masters-degrees/faculty-of-humanities-and-social-sciences/lucerne-master-in-computational-social-sciences-lumacss/) in November 2026.
 
@@ -12,7 +12,7 @@ The workshop is divided into ten parts. Most parts include exercises &mdash; 52 
 
 |[]() |      |
 |------|------|
-| **Part 1. Getting the Tools Ready** <br /> - e.g., downloading course material | **Part 6. Adding Code, Figures, and Tables** <br /> - e.g., plotting data |
+| **Part 1. Getting the Tools Ready** <br /> - e.g., downloading the materials | **Part 6. Adding Code, Figures, and Tables** <br /> - e.g., plotting data |
 | **Part 2. Introducing Quarto** <br /> - e.g., creating a new document | **Part 7. Fine-Tuning** <br /> - e.g., referring to tables |
 | **Part 3. Setting Metadata** <br /> - e.g., defining output formats | **Part 8. Using Version Control** <br /> - e.g., integrating Git and GitHub |
 | **Part 4. Writing Text** <br /> - e.g., adding emphasis to text | **Part 9. Collaborating with Others** <br /> - e.g., working simultaneously with co-authors |
